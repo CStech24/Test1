@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World</title>
+    <!-- Internal CSS starts here -->
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            font-family: verdana;
+            font-size: 30px;
+        }
+    </style>
+    <!-- Internal CSS ends here -->
+</head>
+<body>
+
+    <h1>Hello World</h1>
+    <p>This page is styled with CSS.</p>
+
+</body>
+</html>
+
